@@ -1,0 +1,1 @@
+{original: Dubem, reversed: mebuD, length: 5, timestamp: 2025-11-02T09:35:33.020011}
